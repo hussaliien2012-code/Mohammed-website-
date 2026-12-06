@@ -373,11 +373,12 @@ body {
   border-top: 7px solid var(--main-color);
 }
 
-.footer .container {
+.footer .containe {
   display: flex;
   align-items: stretch;
   justify-content: space-between;
   min-height: 140px;
+  padding: 0 15px;
 }
 
 .footer .logo {
@@ -390,15 +391,16 @@ body {
 }
 
 .footer .social {
-  font-size: 30px;
+  font-size: 40px;
   color: var(--main-color);
   display: flex;
   align-items: center;
+  transform: translateX(50px);
 }
 
 .footer .social .i {
   color: var(--main-color);
-  padding: 0 30px;
+  padding: 0 20px;
 }
 
 .footer .copyright {
@@ -420,7 +422,7 @@ body {
   padding-right: 10px;
 }
 @media (max-width: 767px) {
-  .footer .container {
+  .footer .containe {
     display: flex;
     flex-direction: column;
     justify-content: center;
