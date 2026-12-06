@@ -390,7 +390,7 @@ body {
 }
 
 .footer .social {
-  font-size: 40px;
+  font-size: 30px;
   color: var(--main-color);
   display: flex;
   align-items: center;
