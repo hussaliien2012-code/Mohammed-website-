@@ -382,7 +382,7 @@ body {
 
 .footer .logo {
   color: white;
-  font-size: 30px;
+  font-size: 20px;
   padding-right: 55px;
   border-right: 3px solid var(--main-color);
   display: flex;
@@ -394,7 +394,6 @@ body {
   color: var(--main-color);
   display: flex;
   align-items: center;
-  transform: translateX(70px);
 }
 
 .footer .social .i {
